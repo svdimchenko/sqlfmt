@@ -2,6 +2,7 @@ from pathlib import Path
 from typing import List, Union
 
 import click
+
 from sqlfmt import api
 from sqlfmt.config import load_config_file
 from sqlfmt.mode import Mode
