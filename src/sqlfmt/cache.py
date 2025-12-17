@@ -37,10 +37,10 @@ def load_cache() -> Cache:
             cache: Cache = pickle.load(f)
             return cache
     except (
-        pickle.UnpicklingError, 
-        ValueError, 
-        IndexError, 
-        FileNotFoundError, 
+        pickle.UnpicklingError,
+        ValueError,
+        IndexError,
+        FileNotFoundError,
         ModuleNotFoundError,
     ):
         return {}
